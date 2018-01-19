@@ -7,6 +7,7 @@ To install `discordbot.py`, you will need the following:
 * some experience (recommended)
 Since `discord.py` and `discordbot.py` are both part of the official PyPi package directory they can both be installed with the `pip` command. 
 From CMD prompt:
-```py
+```bat
 python -m pip install -U discord.py
-python -m pip install discordbot.py```
+python -m pip install discordbot.py
+```
