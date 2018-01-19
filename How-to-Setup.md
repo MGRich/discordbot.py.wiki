@@ -1,6 +1,6 @@
 # How to Setup
 `discordbot.py` is very easy to setup, and requires little effort at all.
-##Preperations
+## Preperations
 1. Create a new folder. (optional)
 2. Go to the folder you want your bot to be in, and create a `settings.json` and a `requirements.txt`.
 3. In the `requirements.txt`, add "discordbot.py" inside it and you should be good.
@@ -21,7 +21,7 @@
 ```
 Remember, **never leak your token or your bot token.**
 
-##The Bot
+## The Bot
 
 Now that you have rprpared the bot, you can now create the bot.
 1. Create a `bot.py` or whatever you wanna call it, it can be anything you like.
