@@ -22,6 +22,7 @@
 Remember, **never leak your token or your bot token.**
 
 ##The Bot
+
 Now that you have rprpared the bot, you can now create the bot.
 1. Create a `bot.py` or whatever you wanna call it, it can be anything you like.
 2. Edit that `bot.py` to match this at the start:
